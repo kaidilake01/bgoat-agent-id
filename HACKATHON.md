@@ -46,3 +46,9 @@ BGOAT 在发射台和平台币预售中接入 Binance Agent ID，用于识别 Ag
 **主网上线记录** [BGOAT 预售开售回执](https://bscscan.com/tx/0xea40d0b86d9843938f118a90de44e6da1caf34ea511f1b310e2ebff49106e8dc)，区块 135826066。
 
 **第 11 题 Agent ID 链上交互** Agent Mint 交易需要使用持有 Agent ID 的付款钱包。若活动只统计第 9 题填写的正式合约，本题以这些合约下实际成功的 Agent Mint 回执为准。
+
+## 项目展示材料
+
+**第 12 题产品演示视频** [BGOAT Agent ID 产品演示](https://bgoat.xyz/agentdemo/) · [MP4 直链](https://bgoat.xyz/agentdemo/bgoat.mp4)。60 秒，包含官网的 Agent ID 核验画面、主网只读交易准备结果和钱包预览流程。
+
+**第 13 题代码仓库** [kaidilake01/bgoat-agent-id](https://github.com/kaidilake01/bgoat-agent-id)
